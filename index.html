@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parrots of Visakhapatnam | Feeding Hundreds Daily</title>
+  <meta name="description" content="A heartwarming story of Laxmi Narayan Reddy who feeds hundreds of parrots daily at his home in Visakhapatnam, Andhra Pradesh, India.">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    :root {
+      --green-50: #f0fdf4;
+      --green-100: #dcfce7;
+      --green-200: #bbf7d0;
+      --green-500: #22c55e;
+      --green-600: #16a34a;
+      --green-700: #15803d;
+      --green-800: #166534;
+      --green-900: #14532d;
+      --orange-400: #fb923c;
+      --orange-500: #f97316;
+      --amber-400: #fbbf24;
+      --white: #ffffff;
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-600: #4b5563;
+      --gray-700: #374151;
+      --gray-800: #1f2937;
+      --gray-900: #111827;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--white);
+      color: var(--gray-800);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      min-height: 100dvh;
+      background: linear-gradient(135deg, var(--green-800) 0%, var(--green-600) 50%, var(--green-500) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 60%);
+      animation: float 20s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      33% { transform: translate(30px, -30px) rotate(5deg); }
+      66% { transform: translate(-20px, 20px) rotate(-3deg); }
+    }
+
+    .parrot-emoji {
+      font-size: 5rem;
+      margin-bottom: 1.5rem;
+      animation: bounce 2s ease-in-out infinite;
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 8vw, 4.5rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 1rem;
+      position: relative;
+      z-index: 1;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.2);
+    }
+
+    .hero .subtitle {
+      font-size: clamp(1rem, 3vw, 1.35rem);
+      color: var(--green-100);
+      max-width: 600px;
+      margin-bottom: 2rem;
+      position: relative;
+      z-index: 1;
+      font-weight: 400;
+    }
+
+    .hero .location-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 0.6rem 1.2rem;
+      border-radius: 50px;
+      color: var(--white);
+      font-size: 0.9rem;
+      font-weight: 500;
+      position: relative;
+      z-index: 1;
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      color: rgba(255,255,255,0.6);
+      font-size: 0.85rem;
+      animation: pulse 2s ease-in-out infinite;
+      z-index: 1;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.6; transform: translateX(-50%) translateY(0); }
+      50% { opacity: 1; transform: translateX(-50%) translateY(5px); }
+    }
+
+    /* Stats Strip */
+    .stats-strip {
+      background: var(--white);
+      padding: 1.5rem 1rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      border-bottom: 1px solid var(--gray-100);
+    }
+
+    .stat-card {
+      text-align: center;
+      padding: 1rem 0.5rem;
+      border-radius: 12px;
+      background: var(--green-50);
+    }
+
+    .stat-card .number {
+      font-size: clamp(1.8rem, 5vw, 2.5rem);
+      font-weight: 800;
+      color: var(--green-700);
+      line-height: 1;
+    }
+
+    .stat-card .label {
+      font-size: 0.75rem;
+      color: var(--gray-600);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 0.25rem;
+      font-weight: 500;
+    }
+
+    /* Section Styling */
+    .section {
+      padding: 4rem 1.5rem;
+    }
+
+    .section-dark {
+      background: var(--green-800);
+      color: var(--white);
+    }
+
+    .section-alt {
+      background: var(--gray-50);
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--green-600);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-dark .section-label {
+      color: var(--green-200);
+    }
+
+    .section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 6vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+      color: var(--gray-900);
+    }
+
+    .section-dark h2 {
+      color: var(--white);
+    }
+
+    .section p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--gray-600);
+      margin-bottom: 1.5rem;
+    }
+
+    .section-dark p {
+      color: var(--green-100);
+    }
+
+    /* Schedule Cards */
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .schedule-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 1.5rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      border: 1px solid var(--gray-100);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .schedule-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    }
+
+    .schedule-card .time-icon {
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .schedule-card .time {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--green-700);
+      margin-bottom: 0.25rem;
+    }
+
+    .schedule-card .period {
+      font-size: 0.8rem;
+      color: var(--gray-600);
+      font-weight: 500;
+    }
+
+    .schedule-card .note {
+      font-size: 0.7rem;
+      color: var(--orange-500);
+      margin-top: 0.5rem;
+      font-weight: 500;
+    }
+
+    /* Growth Journey */
+    .growth-track {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 2rem;
+      overflow-x: auto;
+      padding-bottom: 1rem;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .growth-step {
+      flex: 0 0 auto;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      text-align: center;
+      min-width: 90px;
+    }
+
+    .growth-step .count {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--amber-400);
+    }
+
+    .growth-step .label {
+      font-size: 0.7rem;
+      color: var(--green-200);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .growth-arrow {
+      color: rgba(255,255,255,0.3);
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    /* Expense Breakdown */
+    .expense-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+      margin-top: 2rem;
+      border: 1px solid var(--gray-100);
+    }
+
+    .expense-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--gray-100);
+    }
+
+    .expense-row:last-child {
+      border-bottom: none;
+    }
+
+    .expense-row .expense-label {
+      font-size: 0.95rem;
+      color: var(--gray-600);
+    }
+
+    .expense-row .expense-value {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--green-700);
+    }
+
+    .expense-highlight {
+      background: var(--green-50);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-top: 1.5rem;
+      text-align: center;
+      border: 1px solid var(--green-200);
+    }
+
+    .expense-highlight .big-number {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--green-700);
+    }
+
+    .expense-highlight .big-label {
+      font-size: 0.85rem;
+      color: var(--gray-600);
+      margin-top: 0.25rem;
+    }
+
+    /* People Section */
+    .people-cards {
+      display: grid;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .person-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      border: 1px solid var(--gray-100);
+    }
+
+    .person-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .person-avatar.green { background: var(--green-100); }
+    .person-avatar.orange { background: #fff7ed; }
+
+    .person-info h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gray-900);
+    }
+
+    .person-info p {
+      font-size: 0.85rem;
+      color: var(--gray-600);
+      margin: 0;
+    }
+
+    /* Quote Section */
+    .quote-section {
+      background: linear-gradient(135deg, var(--green-700) 0%, var(--green-600) 100%);
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    .quote-mark {
+      font-size: 4rem;
+      color: var(--green-300);
+      line-height: 1;
+      opacity: 0.5;
+    }
+
+    .quote-text {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.4rem, 5vw, 2rem);
+      color: var(--white);
+      font-weight: 700;
+      line-height: 1.4;
+      max-width: 600px;
+      margin: 1rem auto;
+    }
+
+    .quote-author {
+      color: var(--green-200);
+      font-size: 0.9rem;
+      margin-top: 1.5rem;
+    }
+
+    /* Video CTA */
+    .cta-section {
+      padding: 3rem 1.5rem;
+      text-align: center;
+      background: var(--gray-50);
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: #ff0000;
+      color: var(--white);
+      text-decoration: none;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(255,0,0,0.3);
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(255,0,0,0.4);
+    }
+
+    .cta-btn svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--gray-900);
+      color: var(--gray-600);
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+    }
+
+    footer .heart {
+      color: #ef4444;
+    }
+
+    footer p {
+      font-size: 0.85rem;
+      line-height: 1.6;
+    }
+
+    footer .footer-links {
+      margin-top: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    footer .footer-links a {
+      color: var(--green-500);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    /* Tablet+ */
+    @media (min-width: 640px) {
+      .stats-strip {
+        grid-template-columns: repeat(4, 1fr);
+        padding: 2rem;
+      }
+
+      .section {
+        padding: 5rem 2rem;
+      }
+
+      .people-cards {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* Desktop */
+    @media (min-width: 1024px) {
+      .hero {
+        padding: 4rem 2rem;
+      }
+
+      .schedule-grid {
+        gap: 1.5rem;
+      }
+
+      .section {
+        padding: 6rem 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="parrot-emoji">🦜</div>
+    <h1>Parrots of<br>Visakhapatnam</h1>
+    <p class="subtitle">Every day, hundreds of wild parrots visit one home in Andhra Pradesh for a meal of rice. A story of kindness that grew wings.</p>
+    <div class="location-tag">
+      📍 Visakhapatnam, Andhra Pradesh, India
+    </div>
+    <div class="scroll-indicator">↓ scroll to explore</div>
+  </section>
+
+  <!-- Stats Strip -->
+  <div class="stats-strip">
+    <div class="stat-card">
+      <div class="number">100+</div>
+      <div class="label">Parrots Daily</div>
+    </div>
+    <div class="stat-card">
+      <div class="number">7-8</div>
+      <div class="label">Kg Rice / Day</div>
+    </div>
+    <div class="stat-card">
+      <div class="number">3x</div>
+      <div class="label">Feeds Per Day</div>
+    </div>
+    <div class="stat-card">
+      <div class="number">3-4K</div>
+      <div class="label">INR Monthly</div>
+    </div>
+  </div>
+
+  <!-- The Story -->
+  <section class="section">
+    <div class="container">
+      <div class="section-label">The Story</div>
+      <h2>It started with a few hungry parrots</h2>
+      <p>What began as feeding a handful of parrots at his home in Visakhapatnam has turned into a daily ritual that draws hundreds of rose-ringed parakeets. Laxmi Narayan Reddy's house has become a trusted stop for these beautiful birds.</p>
+      <p>From a few curious visitors to flocks of 10, 20, 50, and now over 100 parrots — the word has clearly spread among the parrots of Andhra Pradesh.</p>
+    </div>
+  </section>
+
+  <!-- Daily Schedule -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-label">Daily Routine</div>
+      <h2>Three meals a day, rain or shine</h2>
+      <p>The parrots know the schedule. They arrive on time — sometimes even before the food is ready.</p>
+      
+      <div class="schedule-grid">
+        <div class="schedule-card">
+          <div class="time-icon">🌅</div>
+          <div class="time">6:00 AM</div>
+          <div class="period">Morning Feed</div>
+          <div class="note">Sometimes 5:30 AM</div>
+        </div>
+        <div class="schedule-card">
+          <div class="time-icon">☀️</div>
+          <div class="time">1:00 PM</div>
+          <div class="period">Afternoon Feed</div>
+        </div>
+        <div class="schedule-card">
+          <div class="time-icon">🌇</div>
+          <div class="time">4:00 PM</div>
+          <div class="period">Evening Feed</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Growth -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-label">The Journey</div>
+      <h2>From a few to a flock</h2>
+      <p>What started as an act of kindness has grown into something extraordinary. The parrots keep coming back — and they bring friends.</p>
+
+      <div class="growth-track">
+        <div class="growth-step">
+          <div class="count">A Few</div>
+          <div class="label">Started</div>
+        </div>
+        <div class="growth-arrow">→</div>
+        <div class="growth-step">
+          <div class="count">10</div>
+          <div class="label">Visitors</div>
+        </div>
+        <div class="growth-arrow">→</div>
+        <div class="growth-step">
+          <div class="count">20</div>
+          <div class="label">Regulars</div>
+        </div>
+        <div class="growth-arrow">→</div>
+        <div class="growth-step">
+          <div class="count">50</div>
+          <div class="label">Growing</div>
+        </div>
+        <div class="growth-arrow">→</div>
+        <div class="growth-step">
+          <div class="count">100+</div>
+          <div class="label">Daily</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expense -->
+  <section class="section">
+    <div class="container">
+      <div class="section-label">The Cost of Kindness</div>
+      <h2>Feeding a hundred parrots isn't free</h2>
+      <p>But it's more affordable than you might think. Rice — a staple in every Andhra household — goes a long way.</p>
+
+      <div class="expense-card">
+        <div class="expense-row">
+          <span class="expense-label">Rice per day</span>
+          <span class="expense-value">7 - 8 kg</span>
+        </div>
+        <div class="expense-row">
+          <span class="expense-label">Feeds per day</span>
+          <span class="expense-value">3 times</span>
+        </div>
+        <div class="expense-row">
+          <span class="expense-label">Monthly cost</span>
+          <span class="expense-value">₹3,000 - ₹4,000</span>
+        </div>
+        <div class="expense-highlight">
+          <div class="big-number">~₹100/day</div>
+          <div class="big-label">That's less than a cup of coffee per parrot per month</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- People -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-label">Behind the Scenes</div>
+      <h2>The people who make it happen</h2>
+
+      <div class="people-cards">
+        <div class="person-card">
+          <div class="person-avatar green">🏠</div>
+          <div class="person-info">
+            <h3>Laxmi Narayan Reddy</h3>
+            <p>House owner & the person behind this beautiful initiative</p>
+          </div>
+        </div>
+        <div class="person-card">
+          <div class="person-avatar orange">👤</div>
+          <div class="person-info">
+            <h3>Vysakh</h3>
+            <p>From Andhra Pradesh — helping document and share this story</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section class="quote-section">
+    <div class="quote-mark">"</div>
+    <div class="quote-text">Every grain of rice is a promise — that we will be here tomorrow, and so will they.</div>
+    <div class="quote-author">— The spirit of Visakhapatnam's parrot feeders</div>
+  </section>
+
+  <!-- Watch Video -->
+  <section class="cta-section">
+    <div class="container">
+      <p style="font-size: 1rem; color: var(--gray-600); margin-bottom: 1.5rem;">Watch the full story on BBC Telugu</p>
+      <a href="https://www.youtube.com/watch?v=MS5v0kqGrGM" target="_blank" rel="noopener" class="cta-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        Watch on YouTube
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with <span class="heart">❤</span> for the parrots of Visakhapatnam</p>
+    <p style="margin-top: 0.5rem; font-size: 0.8rem;">Laxmi Narayan Reddy's house, Andhra Pradesh, India</p>
+    <div class="footer-links">
+      <a href="https://www.youtube.com/watch?v=MS5v0kqGrGM" target="_blank" rel="noopener">Watch Story</a>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+
+</body>
+</html>
